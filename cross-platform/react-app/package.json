@@ -136,7 +136,8 @@
     ]
   },
   "relativeDependencies": {
-    "@itwin/mobile-sdk-core": "../../../mobile-sdk-core",
+    "@itwin/mobile-sdk-core": "../../../mobile-sdk-core/mobile-sdk-core",
+    "@itwin/mobile-sdk-messaging": "../../../mobile-sdk-core/mobile-sdk-messaging",
     "@itwin/mobile-ui-react": "../../../mobile-ui-react"
   }
 }
