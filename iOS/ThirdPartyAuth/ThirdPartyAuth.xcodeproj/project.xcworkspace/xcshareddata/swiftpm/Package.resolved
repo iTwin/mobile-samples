@@ -41,8 +41,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/iTwin/mobile-native-ios",
       "state" : {
-        "revision" : "b29fe76ff2180f25f6c356539d9a218134eecb9d",
-        "version" : "5.14.48"
+        "revision" : "4c4793fc19b69e57fbbd016961b1d9d5ed36b597",
+        "version" : "5.16.46"
       }
     },
     {
@@ -50,8 +50,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/iTwin/mobile-sdk-ios.git",
       "state" : {
-        "revision" : "730e74190a19f0257dd199e9a55cefa81d0adbf7",
-        "version" : "0.32.10"
+        "revision" : "2834b618f9a3e43a06da06fd580063e80c2b074f",
+        "version" : "0.32.11"
       }
     },
     {
